@@ -23,9 +23,9 @@ module.exports = {
   plugins: [new ModuleFederationPlugin({
     name: 'host',
     remotes: {
-      booking: 'booking@http://localhost:3001/remoteEntry.js',
-      courts: 'courts@http://localhost:3002/remoteEntry.js',
-      admin: 'admin@http://localhost:3003/remoteEntry.js'
+      booking: 'booking@http://rally-booking-by-art.netlify.app/remoteEntry.js',
+      courts: 'courts@http://rally-courts-by-art.netlify.app/remoteEntry.js',
+      admin: 'admin@http://rally-admin-by-art.netlify.app/remoteEntry.js'
     },
     shared: { react: { singleton: true, requiredVersion: deps.react }, 'react-dom': { singleton: true, requiredVersion: deps['react-dom'] }, '@mui/material': { singleton: true, requiredVersion: deps['@mui/material'] } }
   }), new HtmlWebpackPlugin({ template: './src/index.html' })]
