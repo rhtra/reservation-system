@@ -1,7 +1,13 @@
 {
   "name": "pickleball-reservation-microfrontends",
   "private": true,
-  "workspaces": ["host", "booking", "courts", "admin", "server"],
+  "workspaces": [
+    "host",
+    "booking",
+    "courts",
+    "admin",
+    "server"
+  ],
   "scripts": {
     "dev": "concurrently \"npm run dev:host\" \"npm run dev:booking\" \"npm run dev:courts\" \"npm run dev:admin\" \"npm run dev:server\"",
     "dev:host": "npm run start --workspace host",
@@ -10,5 +16,8 @@
     "dev:admin": "npm run start --workspace admin",
     "build": "npm run build --prefix host && npm run build --prefix booking && npm run build --prefix courts && npm run build --prefix admin"
   },
-  "devDependencies": {"concurrently": "^9.1.2"}
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "dotenv": "^18.0.10"
+  }
 }
